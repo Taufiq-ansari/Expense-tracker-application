@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "597786809040",
+    "project_id": "expenseapp-1d810",
+    "storage_bucket": "expenseapp-1d810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:597786809040:android:a85164ab06143f24e944d5",
+        "android_client_info": {
+          "package_name": "com.example.expenses_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlkXikqAqydLUdi7x5qDaxiSB1VeLsSx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
